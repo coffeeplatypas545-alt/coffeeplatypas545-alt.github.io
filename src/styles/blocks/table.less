@@ -4,30 +4,122 @@
     color: @black;
     text-align: center;
 
+    @media @bw768 {
+        display: block;
+        margin: 0 -20px;
+    }
+
+    &__head,
+    &__body,
+    &__footer {
+        @media @bw768 {
+            display: block;
+        }
+    }
+
+    &__head-tr,
+    &__footer-tr {
+        @media @bw768 {
+            display: flex;
+        }
+    }
+
+    &__th,
+    &__footer-th {
+        @media @bw768 {
+            box-sizing: border-box;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-transform: uppercase;
+            height: auto;
+            width: 33.333%;
+            padding: 20px 5px;
+        }
+
+        &:first-child {
+            @media @bw768 {
+                display: none;
+            }
+        }
+
+        &:nth-child(2) {
+            @media @bw768 {
+                padding-left: 15px;
+            }
+        }
+
+        &:last-child {
+            @media @bw768 {
+                padding-right: 20px;
+            }
+        }
+    }
+
     &__th {
         height: 85px;
         text-transform: uppercase;
         font-weight: 600;
         font-size: 18px;
         line-height: 1.38;
-        border-bottom: 1px solid #bfbfbf;
+        border-right: 1px solid #bfbfbf;
+
+        @media @bw1020 {
+            font-size: 14px;
+        }
+
+        @media @bw768 {
+            font-weight: 600;
+            background-color: fade(@black, 3%);
+        }
+
+        &:last-child {
+            border-right: none;
+        }
+
+        br {
+            display: none;
+
+            @media @bw768 {
+                display: block;
+            }
+        }
+    }
+
+    &__tr {
+        @media @bw768 {
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        &:nth-child(2n-1) {
+            background-color: fade(@black, 3%);
+
+            @media @bw768 {
+                background-color: transparent;
+            }
+        }
+    }
+
+    &__footer-tr {
+        @media @bw768 {
+            border-top: 1px solid #bfbfbf;
+        }
+    }
+
+    &__footer-th {
+        height: 60px;
+        font-size: 0;
         border-right: 1px solid #bfbfbf;
 
         &:last-child {
             border-right: none;
         }
-    }
 
-    &__tr {
-        &:nth-child(odd) {
+        @media @bw768 {
+            font-weight: 600;
+            font-size: 16px;
             background-color: fade(@black, 3%);
-        }
-
-        &:last-child {
-            .table__body-th,
-            .table__td {
-                border-bottom: none;
-            }
         }
     }
 
@@ -35,27 +127,62 @@
     &__td {
         box-sizing: border-box;
         height: 50px;
-        border-bottom: 1px solid #bfbfbf;
-        border-right: 1px solid #bfbfbf;
     }
 
     &__body-th {
         padding: 13px 15px 12px 0;
+        border-top: 1px solid #bfbfbf;
+        border-bottom: 1px solid #bfbfbf;
         font-weight: 400;
         font-size: 18px;
         line-height: 1.38;
         text-align: left;
-        border-left: none;
+
+        @media @bw768 {
+            display: block;
+            width: 100%;
+            text-align: center;
+            font-weight: 600;
+            border-top: none;
+            padding: 13px 15px;
+            background-color: #e5e5e5;
+        }
     }
 
     &__td {
         padding: 13px 10px 12px;
+        border: 1px solid #bfbfbf;
         font-weight: 600;
         font-size: 16px;
         line-height: 1.375;
 
+        @media @bw768 {
+            box-sizing: border-box;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 33.333%;
+            border: none;
+            border-right: 1px solid #bfbfbf;
+            border-bottom: 1px solid #bfbfbf;
+
+            &:nth-child(3) {
+                background-color: fade(@black, 5%);
+            }
+        }
+
+        &:nth-child(2) {
+            @media @bw768 {
+                padding-left: 15px;
+            }
+        }
+
         &:last-child {
             border-right: none;
+
+            @media @bw768 {
+                padding-right: 20px;
+            }
         }
     }
 

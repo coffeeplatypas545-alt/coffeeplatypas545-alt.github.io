@@ -20,10 +20,15 @@
     &__picture {
         display: block;
         position: relative;
+        width: 100%;
         margin: 0 0 25px;
         font-size: 0;
         text-decoration: none;
         overflow: hidden;
+
+        @media @bw1660 {
+            margin: 0 0 20px;
+        }
 
         &::after {
             content: '';
@@ -35,12 +40,29 @@
 
     &__title {
         margin: 0 0 15px;
-        min-height: 65px;
+        min-height: 66px;
+        color: @black;
         font-weight: 600;
         font-size: 24px;
-        line-height: 1.375;
+        line-height: 33px;
         text-decoration: underline transparent;
         transition: color 0.2s, text-decoration-color 0.2s;
+
+        @media @bw1660 {
+            margin: 0 0 10px;
+        }
+
+        @media @bw1340 {
+            min-height: 54px;
+            font-size: 20px;
+            line-height: 27px;
+        }
+
+        @media @bw768 {
+            min-height: 45px;
+            font-size: 16px;
+            line-height: 22px;
+        }
     }
 
     &__img {
@@ -55,12 +77,19 @@
 
     &__description {
         margin: 0 0 auto;
+        font-size: 16px;
+        line-height: 22px;
+
+        @media @bw768 {
+            font-size: 14px;
+            line-height: 19px;
+        }
     }
 
     &__time {
         margin: 15px 0 0;
         font-weight: 300;
         font-size: 14px;
-        line-height: 1.35;
+        line-height: 19px;
     }
 }
