@@ -3,15 +3,33 @@
         Блог
     </h2>
     <div class="listing__article-list">
-        @@include('article-card.html', {
-            "class": "listing__article-card",
-            "img": "assets/images/events/nirvana.jpg",
-            "alt": "nirvana",
-            "title": "Есть тема, нужно обсудить с HowStuffWorks",
-            "descr": "Один из самых популярных подкастов в мире. В нём авторы объясняют, как устроены разные вещи.",
-            "time": "14.12.2026 | начало 18.30",
-            "datetime": "2026-12-14T18:30"
-        })
+        <!-- prettier-ignore -->
+        @@loop('article-card.html', [
+            {
+                "class": "listing__article-card",
+                "img": "assets/images/blog/theatre.jpg",
+                "img_webp": "assets/images/blog/theatre.webp",
+                "img_tablet": "assets/images/blog/theatre_tablet.jpg",
+                "img_tablet_webp": "assets/images/blog/theatre_tablet.webp",
+                "alt": "Theatre Photoshoot",
+                "title": "Фотосессия в стенах Театра драмы",
+                "descr": "Организовывая фотосессию для локального бренда",
+                "time": "26.11.2021",
+                "datetime": "2021-11-26T00:00"
+            },
+            {
+                "class": "listing__article-card",
+                "img": "assets/images/blog/theatre.jpg",
+                "img_webp": "assets/images/blog/theatre.webp",
+                "img_tablet": "assets/images/blog/theatre_tablet.jpg",
+                "img_tablet_webp": "assets/images/blog/theatre_tablet.webp",
+                "alt": "Theatre Photoshoot",
+                "title": "Фотосессия в стенах Театра драмы",
+                "descr": "Организовывая фотосессию для локального бренда",
+                "time": "26.11.2021",
+                "datetime": "2021-11-26T00:00"
+            }
+        ])
     </div>
     <a href="#" class="listing__link link">Смотреть все</a>
 </section>

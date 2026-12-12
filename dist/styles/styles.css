@@ -2164,6 +2164,36 @@ textarea {
     padding-left: 20px;
     padding-right: 20px;
   }
+  .article-card__link {
+    width: 100%;
+    margin-right: 0;
+    margin-bottom: 20px;
+  }
+  .article-card__info {
+    padding-right: 0;
+    padding-top: 0;
+  }
+  .article-card__time {
+    margin-bottom: 20px;
+  }
+  .article-card__title-link {
+    margin: 0 0 20px;
+  }
+  .article-card__arrow {
+    display: none;
+  }
+  .article-card {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+  }
+  .article-card + .article-card {
+    margin-top: 60px;
+  }
+  .article-card + .article-card::before {
+    margin-bottom: 30px;
+  }
   .listing {
     padding-left: 20px;
     padding-right: 20px;

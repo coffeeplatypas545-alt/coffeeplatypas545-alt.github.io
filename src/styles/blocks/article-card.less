@@ -1,10 +1,25 @@
 .article-card {
     box-sizing: border-box;
+    position: relative;
     display: flex;
+    width: 100%;
+
+    @media @bw1170 {
+        flex-direction: column;
+        max-width: 708px;
+    }
+
+    &:active {
+        .article-card__picture {
+            box-shadow: 0 0 30px fade(@black, 55%);
+        }
+    }
 
     &:hover {
-        .article-card__picture {
-            box-shadow: 0px 0px 30px 0px rgba(31, 30, 30, 0.55);
+        @media (hover: hover) {
+            .article-card__picture {
+                box-shadow: 0 0 30px fade(@black, 55%);
+            }
         }
     }
 
@@ -28,19 +43,22 @@
     }
 
     &__link {
-        margin-right: 60px;
+        flex-shrink: 0;
+        align-self: flex-start;
         display: block;
         width: 467px;
-        text-decoration: none;
+        margin-right: 60px;
         font-size: 0;
+        text-decoration: none;
 
-        &:hover {
-            & ~ .article-card__info {
-                .article-card__title-link {
-                    color: @red;
-                    text-decoration-color: @red;
-                }
-            }
+        @media @bw1660 {
+            width: 400px;
+        }
+
+        @media @bw1170 {
+            width: 100%;
+            margin-right: 0;
+            margin-bottom: 30px;
         }
     }
 
@@ -78,6 +96,11 @@
         padding-top: 30px;
         padding-bottom: 30px;
         padding-right: 150px;
+
+        @media @bw1170 {
+            padding-right: 0;
+            padding-top: 0;
+        }
     }
 
     &__time {
@@ -86,6 +109,10 @@
         font-size: 16px;
         font-weight: 300;
         line-height: 22px;
+
+        @media @bw1170 {
+            margin-bottom: 20px;
+        }
     }
 
     &__title-link,
@@ -102,6 +129,10 @@
         &:hover {
             color: @red;
             text-decoration-color: @red;
+        }
+
+        @media @bw1170 {
+            margin: 0 0 20px;
         }
     }
 
@@ -120,5 +151,9 @@
         position: absolute;
         right: 0;
         bottom: 30px;
+
+        @media @bw1170 {
+            display: none;
+        }
     }
 }

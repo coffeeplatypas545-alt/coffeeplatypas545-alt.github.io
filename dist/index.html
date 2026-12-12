@@ -91,19 +91,27 @@
           Блог
         </h2>
         <div class="listing__article-list">
+          <!-- prettier-ignore -->
           <article class="article-card listing__article-card">
             <a href="#" class="article-card__link">
               <picture class="article-card__picture">
-                <img src="assets/images/events/nirvana.jpg" alt="nirvana" class="article-card__img" />
+                <source type="image/webp" media="(max-width: 450px)" srcset="assets/images/blog/theatre.webp">
+                <source media="(max-width: 450px)" srcset="assets/images/blog/theatre.jpg">
+
+                <source type="image/webp" media="(max-width: 1169px)" srcset="assets/images/blog/theatre_tablet.webp">
+                <source media="(max-width: 1169px)" srcset="assets/images/blog/theatre_tablet.jpg">
+
+                <source type="image/webp" srcset="assets/images/blog/theatre.webp">
+                <img src="assets/images/blog/theatre.jpg" alt="Theatre Photoshoot" class="article-card__img">
               </picture>
             </a>
             <div class="article-card__info">
-              <time datetime="2026-12-14T18:30" class="article-card__time">
-                14.12.2026 | начало 18.30
+              <time datetime="2021-11-26T00:00" class="article-card__time">
+                26.11.2021
               </time>
               <a href="#" class="article-card__title-link">
                 <h4 class="article-card__title">
-                  Есть тема, нужно обсудить с HowStuffWorks
+                  Фотосессия в стенах Театра драмы
                 </h4>
                 <span class="article-card__arrow arrow">
                   <svg class="arrow__icon" width="91" height="60">
@@ -112,7 +120,39 @@
                 </span>
               </a>
               <p class="article-card__description">
-                Один из самых популярных подкастов в мире. В нём авторы объясняют, как устроены разные вещи.
+                Организовывая фотосессию для локального бренда
+              </p>
+            </div>
+          </article>
+          <article class="article-card listing__article-card">
+            <a href="#" class="article-card__link">
+              <picture class="article-card__picture">
+                <source type="image/webp" media="(max-width: 450px)" srcset="assets/images/blog/theatre.webp">
+                <source media="(max-width: 450px)" srcset="assets/images/blog/theatre.jpg">
+
+                <source type="image/webp" media="(max-width: 1169px)" srcset="assets/images/blog/theatre_tablet.webp">
+                <source media="(max-width: 1169px)" srcset="assets/images/blog/theatre_tablet.jpg">
+
+                <source type="image/webp" srcset="assets/images/blog/theatre.webp">
+                <img src="assets/images/blog/theatre.jpg" alt="Theatre Photoshoot" class="article-card__img">
+              </picture>
+            </a>
+            <div class="article-card__info">
+              <time datetime="2021-11-26T00:00" class="article-card__time">
+                26.11.2021
+              </time>
+              <a href="#" class="article-card__title-link">
+                <h4 class="article-card__title">
+                  Фотосессия в стенах Театра драмы
+                </h4>
+                <span class="article-card__arrow arrow">
+                  <svg class="arrow__icon" width="91" height="60">
+                    <use xlink:href="assets/icons/symbols.svg#arrow"></use>
+                  </svg>
+                </span>
+              </a>
+              <p class="article-card__description">
+                Организовывая фотосессию для локального бренда
               </p>
             </div>
           </article>
